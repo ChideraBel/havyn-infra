@@ -1,0 +1,1 @@
+export const ADMIN_PHONE_NUMBER = "+17736273670";
